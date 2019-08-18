@@ -94,7 +94,7 @@ sudo apt install gparted
 ```bash
 W: Possible missing firmware /lib/firmware/ast_dp501_fw.bin for module ast
 ```
-可以下载[`ast_dp501_fw.bin`](https://github.com/pffang/OpenTechNotes/blob/master/HomeServer/res/ast_dp501_fw.bin)，上传到`/lib/firmware/`解决
+可以下载[`ast_dp501_fw.bin`](../raw/master/HomeServer/res/ast_dp501_fw.bin)，上传到`/lib/firmware/`解决
 
 ## 安装VSCode
 从微软官网https://code.visualstudio.com/docs/setup/linux 抄来的
